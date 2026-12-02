@@ -102,7 +102,7 @@ dev = [
 
 [[package]]
 name = "airllm"
-version = "4.0.0"
+version = "4.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "accelerate" },
@@ -115,9 +115,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "transformers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e2/16/eaa31d2e27d2212e9ef29f06b732e5d965beba9ce7d322422c3be461ad23/airllm-4.0.0.tar.gz", hash = "sha256:908d13e6254f65d02db4c78f18310a36831f2c1ca09d515679942ae7571539b4", size = 77325, upload-time = "2026-09-05T16:00:16.468Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/22/ff6ea75eeedf646935e418d5d2d33c441f2377b71ec6d0c69fcf307c468a/airllm-4.0.1.tar.gz", hash = "sha256:e2205483cf738876f3d375486328eb7f376e0c768a1378cf3971d8e8aa2b103f", size = 85129, upload-time = "2026-11-23T17:15:30.141Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6f/11/b64bd345075adad6e26cbeec8258cdbcd90b619867488a5f39ea1b6727f1/airllm-4.0.0-py3-none-any.whl", hash = "sha256:155e7c286acbfb5f82a358970d980efcefff1e3fcd8a4ebf3c5850137a31d841", size = 83338, upload-time = "2026-09-05T16:00:15.208Z" },
+    { url = "https://files.pythonhosted.org/packages/45/bd/4fa1821def6820a49c291c001302f6fcb277ff0cce594a68ade7b5fcd9ec/airllm-4.0.1-py3-none-any.whl", hash = "sha256:a7027d5e77cf473bbfd825d2489eb8d888bcccf132633cbf2ddcf9362896ab41", size = 92321, upload-time = "2026-11-23T17:15:28.736Z" },
 ]
 
 [[package]]
@@ -293,7 +293,7 @@ wheels = [
 
 [[package]]
 name = "deepspeed"
-version = "0.20.0"
+version = "0.20.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "einops" },
@@ -309,7 +309,7 @@ dependencies = [
     { name = "torch" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0e/55/af1324e7c45295397ab75130e1450ccd3f0e582c81096359b911ecb961c0/deepspeed-0.20.0.tar.gz", hash = "sha256:67195f94b2bc63350f15f2da9126b489122261d2c858f34120f4aa33910bca7d", size = 2110396, upload-time = "2026-11-12T23:03:52.782Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/3a/e975db7c523b1b8b8db68be167083fb2d6284d7e0957eafdd36d336f309b/deepspeed-0.20.2.tar.gz", hash = "sha256:9270360a8e1df5c1f0d95ad07b4c1cd6addaab10baac9a40160410eb7891dfb4", size = 2341875, upload-time = "2026-11-28T22:22:15.075Z" }
 
 [[package]]
 name = "dfloat11"
@@ -609,7 +609,7 @@ wheels = [
 
 [[package]]
 name = "huggingface-hub"
-version = "2.4.0"
+version = "2.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -622,9 +622,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b5/3b/2fcef1eabe52aec90fc8cd253cc154da1d02a446d7bbcdec59b4a51d4be7/huggingface_hub-2.4.0.tar.gz", hash = "sha256:13a6158b9e3393d9d3f248ce99074d50c2a0a1449fb9d8e2f710751e2084c188", size = 1066194, upload-time = "2026-10-29T15:30:12.321Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/75/2a/b00ccb0cb53e46f2d1fef791bab4daefcdea5ec8deae478efee52a67b988/huggingface_hub-2.5.0.tar.gz", hash = "sha256:6ad8a9ea6f7e7b193f16cd94616cd2291fcde073bd20c28a73b567bfcc2ed94d", size = 1077448, upload-time = "2026-11-26T15:42:21.504Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d4/55/ff47f1b082ecf5f43f4bc1e3b932d68eead171dabbbd1a92666c686301d7/huggingface_hub-2.4.0-py3-none-any.whl", hash = "sha256:42ecfd93ede47bdd333daebbf66a32d7bfe2e18752754fe4d2d4f98a0179d801", size = 857021, upload-time = "2026-10-29T15:30:10.421Z" },
+    { url = "https://files.pythonhosted.org/packages/2f/fa/918231dbefebfee731685a29f7677c7105bf59901532c416aa333a91959f/huggingface_hub-2.5.0-py3-none-any.whl", hash = "sha256:f8565260f2031f5a62301d01d8d80bf6f889390f3c3f1b1cfe6d7e10b5a02db8", size = 863578, upload-time = "2026-11-26T15:42:19.807Z" },
 ]
 
 [[package]]
@@ -2220,7 +2220,7 @@ wheels = [
 
 [[package]]
 name = "transformers"
-version = "5.24.0"
+version = "5.24.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "huggingface-hub" },
@@ -2234,9 +2234,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ee/3b/1680200d94d5e567443223dce26f9c6c26c6366ce5232981923c6c01e9d6/transformers-5.24.0.tar.gz", hash = "sha256:906cb8c3cb2123575e263962586a4d21a979ce97feeb95fe6aaf66fe6ae88bf3", size = 10751687, upload-time = "2026-11-21T12:24:32.616Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cb/35/b341c8fddb57f9b404438d048ff0d41d6523b3c6440f8eeed0bb3f4e1725/transformers-5.24.1.tar.gz", hash = "sha256:71fae247d9ad61f553fb84de2089f427f5ff2c080686f9deb51e660487e8c270", size = 10758394, upload-time = "2026-11-24T16:11:46.481Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a4/6c/0a5b01b84e605e811f25d091262f199894c0839dcd7f2a289254cf7a16a7/transformers-5.24.0-py3-none-any.whl", hash = "sha256:ff5ebedf9359f94bb63772b6380eba6e7104d010cbbb2cb82c788817ea7486f6", size = 13549890, upload-time = "2026-11-21T12:24:29.434Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/45/8aa25aeec09086bfd5fa094b91917ff52025c55907363fc94022eac4a0df/transformers-5.24.1-py3-none-any.whl", hash = "sha256:505b39d3e45a3715f3acb81b858eb245ce1a462373b7f99e26f0dcd41ed4cd0f", size = 13556588, upload-time = "2026-11-24T16:11:43.459Z" },
 ]
 
 [[package]]
