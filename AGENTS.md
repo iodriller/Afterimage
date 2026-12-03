@@ -19,6 +19,17 @@ observed evidence. Preserve locked dependencies, model caches, generated
 artifacts, and unrelated worktree changes.
 
 
+## Git and Handoff
+
+- Keep commits focused and use the configured repository-owner identity.
+- The repository owner is the only author and contributor. Never add an
+  assistant, AI tool or bot as author, committer or co-author, and never add
+  co-author trailers, session links, "Generated with" lines or other tool
+  attribution to commits, branches, tags, pull requests (titles, descriptions,
+  comments), release notes, code comments or docs. Naming a tool the product
+  integrates with is fine; crediting a tool for the work is not.
+
+
 ## Install and run contract
 
 - Keep `run.bat`, `run.ps1`, `run.command`, and `run.sh` as the stable
